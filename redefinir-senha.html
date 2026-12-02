@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Redefinir senha</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+
+<body>
+
+    <div class="center">
+        <h1>NOVA SENHA</h1>
+
+        <form id="redefinirForm">
+
+            <div class="txt_field">
+                <input
+                    type="password"
+                    id="novaSenha"
+                    name="novaSenha"
+                    required
+                    minlength="6"
+                    autocomplete="new-password"
+                >
+                <label for="novaSenha">Nova senha:</label>
+            </div>
+
+            <div class="txt_field">
+                <input
+                    type="password"
+                    id="confirmarSenha"
+                    name="confirmarSenha"
+                    required
+                    minlength="6"
+                    autocomplete="new-password"
+                >
+                <label for="confirmarSenha">Confirmar senha:</label>
+            </div>
+
+            <input
+                type="submit"
+                value="Salvar nova senha"
+                id="novaSenhaBtn"
+            >
+
+            <div class="signup_link">
+                <a href="index.html">Voltar para o login</a>
+            </div>
+
+        </form>
+
+        <p id="mensagem"></p>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+    <script src="supabase-config.js"></script>
+
+    <script src="redefinir-senha.js"></script>
+
+</body>
+</html>

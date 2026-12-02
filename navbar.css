@@ -1,0 +1,118 @@
+/* =========================================
+   NAVBAR COMPARTILHADA POR TODAS AS PÁGINAS
+   Cada página pode personalizar a cor de
+   destaque com --nav-accent e a cor do texto
+   com --nav-text.
+   ========================================= */
+
+.site-nav{
+    width:90%;
+    max-width:1200px;
+
+    margin:20px auto;
+    padding:20px 40px;
+
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    gap:20px;
+
+    background:rgba(255,255,255,.35);
+
+    backdrop-filter:blur(15px);
+    -webkit-backdrop-filter:blur(15px);
+
+    border:1px solid rgba(255,255,255,.35);
+    border-radius:25px;
+
+    box-shadow:0 8px 25px rgba(0,0,0,.08);
+
+    font-family:inherit;
+
+    position:relative;
+    z-index:100;
+}
+
+.site-nav .logo{
+    font-size:28px;
+    font-weight:700;
+    letter-spacing:1px;
+
+    color:var(--nav-text,#111);
+    text-decoration:none;
+    white-space:nowrap;
+
+    transition:color .3s;
+}
+
+.site-nav .logo:hover{
+    color:var(--nav-accent,#ff5ca8);
+}
+
+.site-nav ul{
+    display:flex;
+    align-items:center;
+    gap:26px;
+
+    margin:0;
+    padding:0;
+    list-style:none;
+}
+
+.site-nav ul a{
+    position:relative;
+
+    padding-bottom:4px;
+
+    color:var(--nav-text,#111);
+    text-decoration:none;
+
+    font-size:.95rem;
+    font-weight:600;
+
+    transition:color .3s;
+}
+
+.site-nav ul a::after{
+    content:"";
+
+    position:absolute;
+    left:0;
+    bottom:0;
+
+    width:0;
+    height:2px;
+
+    background:var(--nav-accent,#ff5ca8);
+    border-radius:2px;
+
+    transition:width .3s;
+}
+
+.site-nav ul a:hover,
+.site-nav ul a.ativo{
+    color:var(--nav-accent,#ff5ca8);
+}
+
+.site-nav ul a:hover::after,
+.site-nav ul a.ativo::after{
+    width:100%;
+}
+
+@media(max-width:1100px){
+    .site-nav{
+        flex-direction:column;
+
+        padding:18px 22px;
+    }
+
+    .site-nav ul{
+        flex-wrap:wrap;
+        justify-content:center;
+        gap:14px 22px;
+    }
+
+    .site-nav ul a{
+        font-size:.85rem;
+    }
+}

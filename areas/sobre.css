@@ -1,3 +1,8 @@
+:root{
+    --nav-accent:#ff4fa1;
+    --nav-text:#1d1d1d;
+}
+
 *{
     margin:0;
     padding:0;
@@ -11,27 +16,27 @@ body{
     background-image:url("../img/upscalemedia-transformed.jpeg");
     background-size:cover;
     background-position:center;
+    background-attachment:fixed;
 
-    display:flex;
-    justify-content:center;
-    align-items:center;
+    padding:0 20px 60px;
 
-    padding:40px;
+    overflow-x:hidden;
 }
 
 .container{
     width:100%;
-    max-width:1200px;
+    max-width:1100px;
+    margin:0 auto;
 }
 
 .perfil{
     text-align:center;
-    margin-bottom:50px;
+    margin:20px 0 50px;
 }
 
 .perfil img{
-    width:220px;
-    height:220px;
+    width:210px;
+    height:210px;
 
     border-radius:50%;
     object-fit:cover;
@@ -45,8 +50,8 @@ body{
 
 .perfil h1{
     margin-top:20px;
-    font-size:4rem;
-    color:black;
+    font-size:3.5rem;
+    color:#111;
 }
 
 .perfil h2{
@@ -54,51 +59,187 @@ body{
     letter-spacing:6px;
 }
 
-.cards{
-    display:flex;
-    justify-content:center;
-    gap:30px;
-    flex-wrap:wrap;
+.frase{
+    max-width:600px;
+    margin:16px auto 0;
+
+    line-height:1.7;
+    font-size:1.05rem;
+    color:#333;
 }
 
-.card{
-    width:320px;
-    min-height:260px;
+.sections{
+    display:flex;
+    flex-direction:column;
+    gap:28px;
+}
 
-    background:rgba(255,255,255,0.18);
+.sobre-section{
+    position:relative;
 
-    backdrop-filter:blur(15px);
-    -webkit-backdrop-filter:blur(15px);
+    background:rgba(255,255,255,.22);
 
-    border:1px solid rgba(255,255,255,.3);
+    backdrop-filter:blur(18px);
+    -webkit-backdrop-filter:blur(18px);
 
+    border:1px solid rgba(255,255,255,.45);
     border-radius:30px;
 
-    padding:25px;
+    padding:35px 40px;
 
-    color:#222;
+    box-shadow:0 8px 30px rgba(0,0,0,.12);
 
-    box-shadow:0 8px 30px rgba(0,0,0,.15);
-
-    transition:.4s;
+    overflow:hidden;
 }
 
-.card:hover{
-    transform:translateY(-10px);
+.sobre-section::before{
+    content:"";
+
+    position:absolute;
+    top:0;
+    left:0;
+
+    width:6px;
+    height:100%;
+
+    background:linear-gradient(#ff8ac4,#b06cff);
 }
 
-.card h3{
-    color:#ff4fa1;
+.section-title{
+    display:flex;
+    align-items:center;
+    gap:10px;
+
     margin-bottom:20px;
-    font-size:1.6rem;
+
+    color:#ff4fa1;
+    font-size:1.7rem;
 }
 
-.card p,
-.card li{
-    line-height:1.8;
-    font-size:1rem;
+.sobre-section p{
+    margin-bottom:14px;
+
+    line-height:1.85;
+    color:#222;
 }
 
-.card ul{
+.sobre-section p:last-child{
+    margin-bottom:0;
+}
+
+.info-grid{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+    gap:16px;
+}
+
+.info-item{
+    background:rgba(255,255,255,.38);
+
+    border:1px solid rgba(255,255,255,.5);
+    border-radius:18px;
+
+    padding:16px 20px;
+}
+
+.info-item span{
+    display:block;
+
+    margin-bottom:6px;
+
+    font-size:.75rem;
+    font-weight:700;
+    letter-spacing:1.5px;
+    text-transform:uppercase;
+
+    color:#c23d7f;
+}
+
+.info-item strong{
+    color:#222;
+    font-weight:600;
+    line-height:1.5;
+    overflow-wrap:anywhere;
+}
+
+.objetivos{
+    display:grid;
+    gap:10px;
+
+    margin-top:18px;
+
     list-style:none;
+}
+
+.objetivos li{
+    position:relative;
+
+    padding-left:20px;
+
+    line-height:1.7;
+    color:#222;
+}
+
+.objetivos li::before{
+    content:"";
+
+    position:absolute;
+    left:0;
+    top:10px;
+
+    width:7px;
+    height:7px;
+
+    border-radius:50%;
+    background:#ff4fa1;
+}
+
+.ppe-card,
+.projeto-card{
+    margin-top:22px;
+    padding:12px;
+
+    background:rgba(255,255,255,.55);
+
+    border:1px solid rgba(255,255,255,.6);
+    border-radius:20px;
+
+    box-shadow:0 10px 30px rgba(0,0,0,.15);
+}
+
+.ppe-card img,
+.projeto-card img{
+    display:block;
+
+    width:100%;
+    height:auto;
+
+    border-radius:14px;
+}
+
+.ppe-card figcaption,
+.projeto-card figcaption{
+    padding:12px 10px 4px;
+
+    text-align:center;
+    font-size:.9rem;
+    color:#555;
+}
+
+@media(max-width:700px){
+    .perfil h1{
+        font-size:2.6rem;
+    }
+
+    .perfil h2{
+        letter-spacing:4px;
+    }
+
+    .sobre-section{
+        padding:28px 24px;
+    }
+
+    .section-title{
+        font-size:1.4rem;
+    }
 }

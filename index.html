@@ -19,6 +19,7 @@
                 <input
                     type="email"
                     id="usuario"
+                    name="email"
                     required
                     autocomplete="email"
                 >
@@ -29,6 +30,7 @@
                 <input
                     type="password"
                     id="senha"
+                    name="senha"
                     required
                     autocomplete="current-password"
                 >
@@ -36,7 +38,7 @@
             </div>
 
             <div class="pass">
-                Esqueceu sua senha?
+                <button type="button" id="recuperarSenha">Esqueceu sua senha?</button>
             </div>
 
             <input
@@ -55,7 +57,9 @@
     </div>
 
     <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
-    
+
+    <script src="supabase-config.js"></script>
+
     <script src="script.js"></script>
 
 </body>

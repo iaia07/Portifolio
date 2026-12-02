@@ -1,5 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap');
 
+:root{
+    --nav-accent:#81214e;
+    --nav-text:#1d1d1d;
+}
+
 *{
     margin:0;
     padding:0;
@@ -19,8 +24,10 @@ body{
 
     display:flex;
     flex-direction:column;
-    justify-content:center;
+    justify-content:flex-start;
     align-items:center;
+
+    padding:0 20px 60px;
 }
 
 .titulo{

@@ -15,7 +15,7 @@ body {
 }
 
 .center {
-    width: 350px;
+    width: min(350px, calc(100% - 32px));
 
     background: #fff;
 
@@ -101,7 +101,28 @@ body {
     color: #294f78;
 }
 
-#loginBtn {
+.pass button {
+    padding: 0;
+
+    background: none;
+
+    border: none;
+
+    color: inherit;
+    font: inherit;
+
+    cursor: pointer;
+}
+
+.pass button:focus-visible {
+    outline: 2px solid #294f78;
+    outline-offset: 3px;
+
+    border-radius: 4px;
+}
+
+#loginBtn,
+#novaSenhaBtn {
     width: 100%;
 
     padding: 12px;
@@ -123,13 +144,15 @@ body {
     transition: 0.3s;
 }
 
-#loginBtn:hover {
+#loginBtn:hover,
+#novaSenhaBtn:hover {
     background: #1f3d5e;
 
     transform: scale(1.03);
 }
 
-#loginBtn:disabled {
+#loginBtn:disabled,
+#novaSenhaBtn:disabled {
     opacity: 0.7;
 
     cursor: not-allowed;
