@@ -109,6 +109,15 @@
     font-size:1rem;
 }
 
+.carrossel-slide figcaption .anexo-nome{
+    display:block;
+
+    color:#c23d7f;
+
+    font-weight:700;
+    letter-spacing:.02em;
+}
+
 .carrossel-seta{
     position:absolute;
     top:calc(45% - 26px);
